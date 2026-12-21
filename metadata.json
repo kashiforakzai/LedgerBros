@@ -1,0 +1,6 @@
+{
+  "name": "LedgerBros",
+  "description": "Multi-user online business and personal accounting system with unlimited members, role permissions, invitations, live profit/loss tracking, and Supabase Realtime sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
